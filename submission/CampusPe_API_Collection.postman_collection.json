@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "CampusPe Pre-Prod API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Read-only (GET/OPTIONS/HEAD) API checks for CampusPe pre-production environment."
+  },
+  "item": [
+    {
+      "name": "GET Live Jobs Feed",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+          "protocol": "https",
+          "host": ["api-preprod", "campuspe", "com"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            {"key": "country", "value": "india"},
+            {"key": "sort", "value": "recommended"},
+            {"key": "limit", "value": "20"},
+            {"key": "offset", "value": "0"}
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status code is 200', function () { pm.response.to.have.status(200); });",
+              "pm.test('Response time < 2000ms', function () { pm.expect(pm.response.responseTime).to.be.below(2000); });",
+              "pm.test('Valid JSON response', function () { pm.response.to.be.json; });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    },
+    {
+      "name": "GET Auth Me (Unauthenticated)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api-preprod.campuspe.com/api/auth/me",
+          "protocol": "https",
+          "host": ["api-preprod", "campuspe", "com"],
+          "path": ["api", "auth", "me"]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Unauthenticated request denied (401/403/429)', function () { pm.expect([401, 403, 429]).to.include(pm.response.code); });",
+              "pm.test('No 5xx server error', function () { pm.expect(pm.response.code).to.be.below(500); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OPTIONS Live Jobs Feed (CORS)",
+      "request": {
+        "method": "OPTIONS",
+        "header": [],
+        "url": {
+          "raw": "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+          "protocol": "https",
+          "host": ["api-preprod", "campuspe", "com"],
+          "path": ["api", "jobs", "live"],
+          "query": [
+            {"key": "country", "value": "india"},
+            {"key": "sort", "value": "recommended"},
+            {"key": "limit", "value": "20"},
+            {"key": "offset", "value": "0"}
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('OPTIONS does not return 5xx', function () { pm.expect(pm.response.code).to.be.below(500); });"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ]
+    }
+  ]
+}

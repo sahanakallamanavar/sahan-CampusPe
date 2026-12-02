@@ -1,0 +1,38 @@
+{
+  "TC100": {
+    "status": "Blocked",
+    "notes": "No authorized test account/OTP/verification access; clicking Sign Up on home did not open a standalone registration form."
+  },
+  "TC101": {
+    "status": "Blocked",
+    "notes": "Requires authenticated student session (no TEST_EMAIL/TEST_PASSWORD in .env)."
+  },
+  "TC102": {
+    "status": "Pass",
+    "notes": "Verified /jobs search & filters (Location='Bengaluru', Full-Time button) without clicking Apply; UI responded with 0 5xx errors."
+  },
+  "TC103": {
+    "status": "Blocked",
+    "notes": "AI recommendation relevance requires authenticated profile editing (no authorized account)."
+  },
+  "TC104": {
+    "status": "Blocked",
+    "notes": "No CampusPe Chrome extension package or authorized extension access provided."
+  },
+  "TC105": {
+    "status": "Blocked",
+    "notes": "Role/permission matrix (student/recruiter/admin) requires authorized multi-role accounts."
+  },
+  "TC106": {
+    "status": "Pass",
+    "notes": "Verified layout across Chromium, Firefox, and WebKit at 375/768/1366/1920 viewports; no horizontal overflow on home or /jobs."
+  },
+  "TC107": {
+    "status": "Blocked",
+    "notes": "Resume upload requires authenticated student profile (no authorized account)."
+  },
+  "TC108": {
+    "status": "Blocked",
+    "notes": "Forgot password? link is present in Sign In modal, but end-to-end reset requires a synthetic/authorized email inbox."
+  }
+}

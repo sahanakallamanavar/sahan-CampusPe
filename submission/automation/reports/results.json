@@ -1,0 +1,110 @@
+[
+  {
+    "test": "tests/test_02_auth.py::test_tc010_login_entry_reachable[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 3.16
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc011_empty_submit_blocked[chromium]",
+    "status": "Fail",
+    "detail": "  playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.\nE           Call log:\nE             - waiting for locator(\"form button[type=submit]:visible, form input[type=submit]:visible\").last\nE               - locator resolved to <button disabled type=\"submit\" class=\"si-primary\">\u2026</button>\nE             - attempting click action\nE               2 \u00d7 waiting for element to be visible, enabled and stable\nE                 - element is not enabled\nE               - retrying click action\nE               - waiting 20ms\nE               2 \u00d7 waiting for element to be visible, enabled and stable\nE                 - element is not enabled\nE               - retrying click action\nE                 - waiting 100ms\nE               56 \u00d7 waiting for element to be visible, enabled and stable\nE                  - element is not enabled\nE                - retrying click action\nE                  - waiting 500ms\n\n.venv\\Lib\\site-packages\\playwright\\_impl\\utils\\zones.py:58: TimeoutError",
+    "duration_s": 30.11
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc012_invalid_credentials_rejected[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 1.85
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc013_overlong_input_handled[chromium]",
+    "status": "Fail",
+    "detail": "  playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.\nE           Call log:\nE             - waiting for locator(\"form button[type=submit]:visible, form input[type=submit]:visible\").last\nE               - locator resolved to <button disabled type=\"submit\" class=\"si-primary\">\u2026</button>\nE             - attempting click action\nE               2 \u00d7 waiting for element to be visible, enabled and stable\nE                 - element is not enabled\nE               - retrying click action\nE               - waiting 20ms\nE               2 \u00d7 waiting for element to be visible, enabled and stable\nE                 - element is not enabled\nE               - retrying click action\nE                 - waiting 100ms\nE               56 \u00d7 waiting for element to be visible, enabled and stable\nE                  - element is not enabled\nE                - retrying click action\nE                  - waiting 500ms\n\n.venv\\Lib\\site-packages\\playwright\\_impl\\utils\\zones.py:58: TimeoutError",
+    "duration_s": 30.19
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc014_password_field_masked[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 0.02
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc015_script_payload_not_executed[chromium]",
+    "status": "Fail",
+    "detail": "  playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.\nE           Call log:\nE             - waiting for locator(\"form button[type=submit]:visible, form input[type=submit]:visible\").last\nE               - locator resolved to <button disabled type=\"submit\" class=\"si-primary\">\u2026</button>\nE             - attempting click action\nE               2 \u00d7 waiting for element to be visible, enabled and stable\nE                 - element is not enabled\nE               - retrying click action\nE               - waiting 20ms\nE               2 \u00d7 waiting for element to be visible, enabled and stable\nE                 - element is not enabled\nE               - retrying click action\nE                 - waiting 100ms\nE               56 \u00d7 waiting for element to be visible, enabled and stable\nE                  - element is not enabled\nE                - retrying click action\nE                  - waiting 500ms\n\n.venv\\Lib\\site-packages\\playwright\\_impl\\utils\\zones.py:58: TimeoutError",
+    "duration_s": 30.18
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc016_valid_login[chromium]",
+    "status": "Blocked",
+    "detail": "Blocked: no authorized test account supplied (set TEST_EMAIL/TEST_PASSWORD in .env)",
+    "duration_s": 0.0
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc017_session_ends_when_storage_cleared[chromium]",
+    "status": "Blocked",
+    "detail": "Blocked: no authorized test account supplied (set TEST_EMAIL/TEST_PASSWORD in .env)",
+    "duration_s": 0.0
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc018_logout_works[chromium]",
+    "status": "Blocked",
+    "detail": "Blocked: no authorized test account supplied (set TEST_EMAIL/TEST_PASSWORD in .env)",
+    "duration_s": 0.0
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc019_protected_routes_need_auth[chromium-/dashboard]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 1.01
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc019_protected_routes_need_auth[chromium-/profile]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 1.05
+  },
+  {
+    "test": "tests/test_02_auth.py::test_tc019_protected_routes_need_auth[chromium-/admin]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 2.25
+  },
+  {
+    "test": "tests/test_06_campuspe_flows.py::test_tc050_jobs_page_loads_and_lists_jobs[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 2.5
+  },
+  {
+    "test": "tests/test_06_campuspe_flows.py::test_tc051_jobs_search_and_filter[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 3.41
+  },
+  {
+    "test": "tests/test_06_campuspe_flows.py::test_tc052_navigation_to_jobs_from_home[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 2.62
+  },
+  {
+    "test": "tests/test_06_campuspe_flows.py::test_tc053_signup_modal_opens[chromium]",
+    "status": "Fail",
+    "detail": "dle\")\n        su = page.get_by_role(\"button\", name=re.compile(r\"Sign Up\", re.I)).or_(\n            page.get_by_role(\"link\", name=re.compile(r\"Sign Up\", re.I))\n        )\n        assert su.count() > 0, \"Sign Up button missing on home\"\n        su.first.click()\n        page.wait_for_timeout(1000)\n>       assert page.locator(\"input[type=email], input[type=password]\").count() > 0, \"Sign Up form did not open\"\nE       AssertionError: Sign Up form did not open\nE       assert 0 > 0\nE        +  where 0 = count()\nE        +    where count = <Locator frame=<Frame name= url='https://preprod-5927.campuspe.com/'> selector='input[type=email], input[type=password]'>.count\nE        +      where <Locator frame=<Frame name= url='https://preprod-5927.campuspe.com/'> selector='input[type=email], input[type=password]'> = locator('input[type=email], input[type=password]')\nE        +        where locator = <Page url='https://preprod-5927.campuspe.com/'>.locator\n\ntests\\test_06_campuspe_flows.py:46: AssertionError",
+    "duration_s": 3.65
+  },
+  {
+    "test": "tests/test_06_campuspe_flows.py::test_tc054_login_modal_sso_and_forgot_password[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 2.79
+  },
+  {
+    "test": "tests/test_06_campuspe_flows.py::test_tc055_jobs_responsive_mobile_no_overflow[chromium]",
+    "status": "Pass",
+    "detail": "",
+    "duration_s": 6.51
+  }
+]

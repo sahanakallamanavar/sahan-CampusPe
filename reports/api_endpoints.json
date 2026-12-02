@@ -1,0 +1,6 @@
+{
+  "blob:https://preprod-5927.campuspe.com/3fccfccb-cb3b-404e-a9cd-3ded9476ad3c": 200,
+  "https://api-preprod.campuspe.com/api/auth/me": 429,
+  "blob:https://preprod-5927.campuspe.com/ed0c788d-e256-48e8-b0b7-865e63262474": 200,
+  "https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0": 200
+}

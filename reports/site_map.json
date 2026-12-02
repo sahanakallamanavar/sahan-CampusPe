@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://preprod-5927.campuspe.com",
+    "status": 200,
+    "title": "CampusPe \u2014 Jobs, internships and colleges in India",
+    "h1": [
+      "Connect 10X Faster."
+    ],
+    "forms": 0,
+    "inputs": 1,
+    "buttons": [
+      "Colleges",
+      "Employers",
+      "Jobs",
+      "Sign In",
+      "Sign Up",
+      "Colleges",
+      "Employers",
+      "Jobs",
+      "Sign In",
+      "Sign Up",
+      "Join Waitlist",
+      "Explore Jobs"
+    ]
+  },
+  {
+    "url": "https://preprod-5927.campuspe.com/coming-soon/college",
+    "status": 404,
+    "title": "",
+    "h1": [],
+    "forms": 0,
+    "inputs": 0,
+    "buttons": []
+  },
+  {
+    "url": "https://preprod-5927.campuspe.com/jobs",
+    "status": 200,
+    "title": "Jobs in India \u2013 Live job feed | CampusPe",
+    "h1": [
+      "Job Search"
+    ],
+    "forms": 1,
+    "inputs": 2,
+    "buttons": [
+      "Colleges",
+      "Employers",
+      "Jobs",
+      "Sign In",
+      "Sign Up",
+      "Colleges",
+      "Employers",
+      "Jobs",
+      "Sign In",
+      "Sign Up",
+      "All Types",
+      "Full-Time"
+    ]
+  },
+  {
+    "url": "https://preprod-5927.campuspe.com/explore/internships",
+    "status": 403,
+    "title": "",
+    "h1": [],
+    "forms": 0,
+    "inputs": 0,
+    "buttons": []
+  },
+  {
+    "url": "https://preprod-5927.campuspe.com/explore/full-time-jobs",
+    "status": 403,
+    "title": "",
+    "h1": [],
+    "forms": 0,
+    "inputs": 0,
+    "buttons": []
+  },
+  {
+    "url": "https://preprod-5927.campuspe.com/coming-soon/company",
+    "status": 404,
+    "title": "",
+    "h1": [],
+    "forms": 0,
+    "inputs": 0,
+    "buttons": []
+  }
+]
